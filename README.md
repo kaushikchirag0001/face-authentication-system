@@ -1,2 +1,32 @@
-# face-authentication-system
-Developed a real-time face authentication system using OpenCV and LBPH algorithm to recognize an authorized user. Integrated liveness detection using eye-blink analysis to prevent spoofing attacks such as mobile image displays and unauthorized access.
+Face Authentication System
+
+ Overview
+This project detects and authenticates a real user using face recognition and liveness detection.
+
+ Features
+- Face Detection using Haar Cascade
+- Face Recognition using LBPH
+- Blink-based Liveness Detection
+- Real vs Fake Classification
+
+ Tech Stack
+- Python
+- OpenCV
+- NumPy
+
+How to Run
+1. Install dependencies:
+   pip install opencv-contrib-python numpy
+
+2. Train model:
+   python train.py
+
+3. Run detection:
+   python detect.py
+
+Output
+- Real Chirag → Authorized user
+- Fake Chirag → Unauthorized / phone image
+
+Note
+Works best in good lighting conditions.
